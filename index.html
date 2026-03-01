@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Orbit Relay</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="space"></canvas>
+  <div class="hud">
+    <div>
+      <span class="label">ENERGY</span>
+      <span id="energy">0</span>
+    </div>
+    <div>
+      <span class="label">CHAIN</span>
+      <span id="chain">x1.0</span>
+    </div>
+    <button id="pulse" class="btn">Stabilize</button>
+  </div>
+  <div class="panel">
+    <h1>Orbit Relay</h1>
+    <p>Dra fingret för att styra satelliten runt planeten. Samla ljusstrålar, undvik störningar. Tryck Stabilize för att spärra störningar.</p>
+    <button id="start" class="btn primary">Starta</button>
+    <form id="save" class="save">
+      <input id="alias" placeholder="Alias" maxlength="12" required />
+      <button class="btn">Spara score</button>
+    </form>
+    <ol id="scores"></ol>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>

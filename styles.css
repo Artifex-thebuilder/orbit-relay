@@ -1,0 +1,65 @@
+:root {
+  font-family: 'Space Grotesk', system-ui;
+  color-scheme: dark;
+  --bg: #03030a;
+  --panel: rgba(8, 12, 24, 0.86);
+  --accent: #7bf1a8;
+  --warn: #ff5f6d;
+  --text: #f6f6ff;
+}
+
+html, body {
+  margin: 0;
+  background: radial-gradient(circle at top, rgba(123,241,168,0.15), transparent 45%) var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+#space { width: 100vw; height: 100vh; display: block; }
+
+.hud {
+  position: fixed;
+  top: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 0.8rem;
+  align-items: center;
+}
+
+.hud div {
+  background: var(--panel);
+  border-radius: 14px;
+  padding: 0.6rem 1rem;
+  text-align: center;
+}
+
+.label { display: block; font-size: 0.75rem; opacity: 0.7; }
+
+.btn {
+  border: 1px solid var(--accent);
+  background: transparent;
+  color: var(--text);
+  padding: 0.5rem 1.2rem;
+  border-radius: 999px;
+}
+
+.btn.primary { background: var(--accent); color: #032712; border: none; }
+
+.panel {
+  position: fixed;
+  bottom: 1rem;
+  left: 1rem;
+  right: 1rem;
+  background: var(--panel);
+  padding: 1.2rem;
+  border-radius: 22px;
+  max-width: 420px;
+}
+
+.save { display: flex; gap: 0.5rem; margin: 1rem 0; }
+
+#alias { flex: 1; border: none; border-radius: 999px; padding: 0.5rem 1rem; }
+
+#scores { margin: 0; padding-left: 1.1rem; max-height: 150px; overflow-y: auto; }
